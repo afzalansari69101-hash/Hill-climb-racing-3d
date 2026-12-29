@@ -1,0 +1,8 @@
+{
+  "name": "Apex Climb 3D",
+  "description": "3D off-road hill climb racing game featuring 8 distinct worlds, 7 composite 3D vehicles, suspension physics, stunts, and vehicle upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

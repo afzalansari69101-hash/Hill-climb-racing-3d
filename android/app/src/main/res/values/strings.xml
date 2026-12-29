@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Project Pahad</string>
+    <string name="title_activity_main">Project Pahad</string>
+    <string name="package_name">com.projectpahad.game</string>
+    <string name="custom_url_scheme">com.projectpahad.game</string>
+</resources>
